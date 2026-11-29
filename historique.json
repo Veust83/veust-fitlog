@@ -274,6 +274,48 @@
         }
       ],
       "note": "Durée : 1h 11m • Dur"
+    },
+    {
+      "id": 1795951641657,
+      "date": "29.11.2026",
+      "title": "Pecs, Triceps & Abdos Latéraux Safe",
+      "bodyweight": 109.9,
+      "tonnage": 6400,
+      "exercises": [
+        {
+          "name": "Échauffement mobilité épaules & buste",
+          "summary": "3 min @ 0kg"
+        },
+        {
+          "name": "Échauffement progressif Développé assis machine (Chest Press)",
+          "summary": "12 @ 25kg, 8 @ 35kg"
+        },
+        {
+          "name": "Développé assis machine (Chest Press)",
+          "summary": "15 @ 50kg, 15 @ 50kg, 15 @ 50kg"
+        },
+        {
+          "name": "Pec Papillon (Machine Butterfly)",
+          "summary": "12 @ 50kg"
+        },
+        {
+          "name": "Développé Triceps assis machine",
+          "summary": "13 @ 50kg, 9 @ 50kg, 12 @ 45kg"
+        },
+        {
+          "name": "Barre au front avec haltères sur banc",
+          "summary": "13 @ 10kg, 12 @ 10kg"
+        },
+        {
+          "name": "Extension triceps assise au-dessus de la tête",
+          "summary": "12 @ 18kg, 12 @ 18kg"
+        },
+        {
+          "name": "Inclinaison latérale debout avec haltère (Side Bend)",
+          "summary": "12 @ 18kg, 12 @ 18kg, 12 @ 18kg"
+        }
+      ],
+      "note": "Durée : 1h 10m • Easy"
     }
   ]
 }
