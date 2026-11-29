@@ -278,9 +278,9 @@
     {
       "id": 1795951641657,
       "date": "29.11.2026",
-      "title": "Pecs, Triceps & Abdos Latéraux Safe",
-      "bodyweight": 109.9,
-      "tonnage": 6400,
+      "title": "Pecs, Triceps, Épaules, Mollets & Abdos Safe",
+      "bodyweight": 110.0,
+      "tonnage": 13240,
       "exercises": [
         {
           "name": "Échauffement mobilité épaules & buste",
@@ -296,7 +296,7 @@
         },
         {
           "name": "Pec Papillon (Machine Butterfly)",
-          "summary": "12 @ 50kg"
+          "summary": "12 @ 50kg, 12 @ 50kg, 12 @ 45kg"
         },
         {
           "name": "Développé Triceps assis machine",
@@ -313,9 +313,21 @@
         {
           "name": "Inclinaison latérale debout avec haltère (Side Bend)",
           "summary": "12 @ 18kg, 12 @ 18kg, 12 @ 18kg"
+        },
+        {
+          "name": "Haussements d'épaules (Shrugs) aux haltères",
+          "summary": "12 @ 40kg (20 kg par main), 12 @ 40kg (20 kg par main), 12 @ 40kg (20 kg par main)"
+        },
+        {
+          "name": "Développé militaire assis haltères (banc incliné)",
+          "summary": "10 @ 28kg (14 kg par main), 10 @ 28kg (14 kg par main), 10 @ 28kg (14 kg par main)"
+        },
+        {
+          "name": "Mollets assis à la machine",
+          "summary": "12 @ 95kg, 12 @ 95kg, 12 @ 95kg"
         }
       ],
-      "note": "Durée : 1h 10m • Easy"
+      "note": "Durée : 1h 10m • Easy • Poids brut 111,8 kg (habillé, à jeun), net estimé 110 kg • À retenir : Supprimer les abdos rotatifs à la machine pour les prochaines séances. Intégrer systématiquement un exercice d'abdominaux sûr (gainage/anti-rotation) à chaque séance."
     }
   ]
 }
