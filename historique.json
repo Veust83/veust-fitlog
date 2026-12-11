@@ -279,7 +279,7 @@
       "id": 1795951641657,
       "date": "29.11.2026",
       "title": "Pecs, Triceps, Épaules, Mollets & Abdos Safe",
-      "bodyweight": 110.0,
+      "bodyweight": 110,
       "tonnage": 13240,
       "exercises": [
         {
@@ -328,6 +328,36 @@
         }
       ],
       "note": "Durée : 1h 10m • Easy • Poids brut 111,8 kg (habillé, à jeun), net estimé 110 kg • À retenir : Supprimer les abdos rotatifs à la machine pour les prochaines séances. Intégrer systématiquement un exercice d'abdominaux sûr (gainage/anti-rotation) à chaque séance."
+    },
+    {
+      "id": 1797015880885,
+      "date": "11.12.2026",
+      "title": "Tour du Monde Haut du Corps & Core - Charges Lourdes (Sans Jambes)",
+      "bodyweight": 109.9,
+      "tonnage": 5300,
+      "exercises": [
+        {
+          "name": "Développé assis machine (Chest Press)",
+          "summary": "12 @ 55kg, 15 @ 55kg"
+        },
+        {
+          "name": "Tirage horizontal (Appui buste)",
+          "summary": "12 @ 55kg, 12 @ 55kg"
+        },
+        {
+          "name": "Tirage vertical poitrine (Lat Pulldown)",
+          "summary": "12 @ 45kg, 12 @ 45kg"
+        },
+        {
+          "name": "Élévations latérales machine assise",
+          "summary": "12 @ 22.5kg, 12 @ 22.5kg"
+        },
+        {
+          "name": "Rotation du buste machine assise",
+          "summary": "13 @ 35kg, 12 @ 35kg"
+        }
+      ],
+      "note": "Durée : 31:57 • Dur dur"
     }
   ]
 }
